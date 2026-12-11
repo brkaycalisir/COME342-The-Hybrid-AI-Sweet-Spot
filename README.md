@@ -9,9 +9,9 @@ An empirical software engineering study investigating how varying levels of Larg
 
 ## Repository Structure
 
-* **`manual/`**: Baseline 2D platformer built entirely from scratch without AI assistance or external code repositories (0% AI).
-* **`hybrid/`**: Human-in-the-loop workflow combining AI-assisted implementation with human architectural supervision and validation (50% AI).
-* **`ai-assisted/`**: Autonomous AI-driven workflow where code generation, debugging, and structural problem-solving were delegated to LLM assistants (100% AI).
+* **`manual/`**: Baseline 2D platformer built entirely from scratch without AI assistance or external code repositories.
+* **`hybrid/`**: Human-in-the-loop workflow combining AI-assisted implementation with human architectural supervision and validation.
+* **`ai-assisted/`**: Autonomous AI-driven workflow where code generation, debugging, and structural problem-solving were delegated to LLM assistants.
 * **`report/`**: Full academic research paper (`PDF`) detailing methodology, error typology, and structural evaluation.
 
 ---
@@ -57,4 +57,4 @@ All three versions of **Red Box Dodger** were implemented in **Unity (2D URP)** 
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/brkaycalisir/The-Hybrid-AI-Sweet-Spot-COME-342.git](https://github.com/brkaycalisir/The-Hybrid-AI-Sweet-Spot-COME-342.git)
+   git clone https://github.com/brkaycalisir/The-Hybrid-AI-Sweet-Spot-COME-342.git
